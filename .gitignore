@@ -1,0 +1,9 @@
+# midi-swap-watch (nova-bit-vale) local ignores
+.idea/
+*.swo
+coverage/
+*.log
+*.bak
+build/
+*.tar.gz
+.env
