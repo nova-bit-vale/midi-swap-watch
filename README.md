@@ -1,0 +1,1 @@
+Polls a unix socket for swap usage spikes during nginx MIDI asset batch jobs and emits plain text alert lines, safely ignoring empty payloads.
